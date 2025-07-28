@@ -1,0 +1,29 @@
+# Ignorar entorno virtual (si lo usas)
+venv/
+env/
+
+# Ignorar configuraciones de VS Code
+.vscode/
+
+# Ignorar caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar archivo de entorno con claves privadas
+.env
+
+# Ignorar logs y dumps
+*.log
+*.out
+*.bak
+
+# Ignorar archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de pruebas temporales
+test_*.py
+
+# Ignorar dependencias instaladas por pip freeze (si no la usas directamente)
+pip-selfcheck.json
