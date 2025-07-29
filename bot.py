@@ -1,13 +1,21 @@
 # bot.py
 import os
-from dotenv import load_dotenv
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
+
+if not BOT_TOKEN:
+    print("❌ BOT_TOKEN no encontrado. Verifica las variables de entorno.")
+    exit()
+    
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import (
     Application, CommandHandler, MessageHandler,
     filters, ConversationHandler, ContextTypes
 )
 
-load_dotenv()
+from telegram import ReplyKeyboardMarkup
+from dotenv import load_dotenv
+import os
+
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 MENU, ATENCION = range(2)
@@ -17,6 +25,7 @@ def obtener_menu_principal():
         [
             ["🧑‍🎓 Estudiar en el exterior", "📍 Requisitos por país"],
             ["💰 Costos y financiamiento", "💬 Quiero hablar con alguien"],
+            ["🛂 Quiero sacar visa", "🗺️ Navega los procesos paso a paso"],
             ["🔙 Salir del menú"],
         ],
         resize_keyboard=True,
