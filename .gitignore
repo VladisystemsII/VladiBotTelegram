@@ -27,3 +27,4 @@ test_*.py
 
 # Ignorar dependencias instaladas por pip freeze (si no la usas directamente)
 pip-selfcheck.json
+Scripts/
